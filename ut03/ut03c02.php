@@ -1,14 +1,20 @@
 <?php
-// Recogemos datos
-$sueldo = $_POST["sueldo"];
-$puesto = $_POST["puesto"];
+// Si no llega por POST, volvemos al formulario
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header("Location: ut03c02.html");
+    exit();
+}
+
+// Recogemos datos (?? por si no llegan) y pasamos el sueldo a número
+$sueldo = (float) ($_POST["sueldo"] ?? 0);
+$puesto = $_POST["puesto"] ?? "";
 
 // Calculamos porcentaje
-if ($puesto == "base") {
+if ($puesto === "base") {
     $porcentaje = 10; // Base
-} elseif ($puesto == "directivo") {
+} elseif ($puesto === "directivo") {
     $porcentaje = 15; // Directivo
-} elseif ($puesto == "alto_cargo") {
+} elseif ($puesto === "alto_cargo") {
     $porcentaje = 20; // Alto cargo
 } else {
     $porcentaje = 0; // Otro caso

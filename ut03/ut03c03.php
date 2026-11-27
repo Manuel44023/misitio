@@ -1,4 +1,4 @@
-3<?php
+<?php
 $nombre = trim(filter_input(INPUT_POST, 'nombre') ?? '');
 $edad = filter_input(INPUT_POST, 'edad', FILTER_VALIDATE_INT);
 $lenguajes = $_POST['lenguajes'] ?? [];
