@@ -1,0 +1,13 @@
+{
+    "name": "alumno/ut05-composer",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Manuel44023",
+            "email": "4119278@alu.murciaeduca.es"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.24"
+    }
+}
