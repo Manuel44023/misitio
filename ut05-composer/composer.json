@@ -9,5 +9,10 @@
     ],
     "require": {
         "fakerphp/faker": "^1.24"
+    },
+    "autoload": {
+        "psr-4": {
+            "Biblioteca\\": "src/"
+        }
     }
 }
