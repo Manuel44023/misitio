@@ -55,9 +55,7 @@ set-cookie ultima_visita=1797162186; expires=Tue, 12 Jan 2027 11:43:06 GMT; Max-
 
   ![Cookie preferencias manipulada](capturas/p03-4.png)
 
-- Qué parte de tu código lo ha resuelto:
-
-Qué parte de tu código lo ha resuelto: la función validarPreferencias(). Cuando se carga la página, el código lee la cookie con json_decode() y se la pasa a esta función. La función comprueba con in_array() si cada valor está en la lista de valores permitidos ($permitidos). Como "rosa", "enorme" y "fr" no están en la lista, los sustituye por los valores por defecto ($porDefecto).
+- Qué parte de tu código lo ha resuelto: la función validarPreferencias(). Cuando se carga la página, el código lee la cookie con json_decode() y se la pasa a esta función. La función comprueba con in_array() si cada valor está en la lista de valores permitidos ($permitidos). Como "rosa", "enorme" y "fr" no están en la lista, los sustituye por los valores por defecto ($porDefecto).
 
 ## 5. Sin navegador
 
@@ -108,4 +106,4 @@ no hay que fiarse de una cookie porque se puede mandar cualquier valor
 
 
 
-- Explicación: Explicación: las cookies se crean con `httponly` => true, así que el navegador no deja que JavaScript las lea
+- Explicación: las cookies se crean con `httponly` => true, así que el navegador no deja que JavaScript las lea
